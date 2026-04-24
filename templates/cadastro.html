@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Diário do Campo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style2.css')}}">
+</head>
+<body>
+    <main class="login-container">
+        
+        <form action="/cadastro" method="post">
+            
+            <section class="header-form">
+                <h2>Criar conta</h2>
+                <p>Junte-se ao Diário do Campo para gerenciar suas safras.</p>
+            </section>
+            
+            <div class="input-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required placeholder="Nome completo">
+            </div>
+            
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Email">
+            </div>
+            
+            <div class="input-group">
+                <label for="senha">Crie uma senha</label>
+                <input type="password" id="senha" name="senha" required placeholder="Crie uma senha forte">
+            </div>
+            
+            <div class="input-group">
+                <label for="confirma_senha">Confirmar senha</label>
+                <input type="password" id="confirma_senha" name="confirma_senha" required placeholder="Repita a senha">
+            </div>
+            
+            <button type="submit" class="btn-login">Finalizar cadastro</button>
+            
+            <div class="footer-form">
+                <p>Já tem uma conta? <a href="{{ url_for('login') }}">Fazer Login</a></p>
+            </div>
+        
+        </form>
+    </main>
+</body>
+</html>

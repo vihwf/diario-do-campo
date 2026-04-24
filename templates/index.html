@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário do Campo</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='style3.css') }}">
+</head>
+<body class="dashboard-body"> 
+    <header>
+        <nav class="nav-bar-agro">
+            <div class="logo">🌾 Diário do Campo</div>
+            <div class="user-info">
+                <span>Bem vinda, Vitória!</span>
+                <a href="/login" class="btn-sair">Sair</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content">
+        <div class="cards-container">
+            <div class="card-fume">
+                <h4>☁️ Clima</h4>
+                <p>28 C - Ensolarado</p>
+            </div>
+            <div class="card-fume">
+                <h4>📍Localização</h4>
+                <p>Talhão 04 - Setor Sul</p>
+            </div>
+            <div class="card-fume">
+                <h4>🌱 Safra</h4>
+                <p>Milho - 45 dias</p>
+            </div>
+        </div>
+
+        <div class="map-section card-fume">
+            <h3>Mapa da propriedade</h3>
+            <div id="map">
+                <p style="text-align: center; padding: 50px;"><iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3445.9717547133723!2d-55.00145092463459!3d-30.266385974812522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzDCsDE1JzU5LjAiUyA1NMKwNTknNTYuMCJX!5e0!3m2!1spt-BR!2sbr!4v1776728269698!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
